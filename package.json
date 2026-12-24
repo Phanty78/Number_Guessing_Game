@@ -1,0 +1,19 @@
+{
+  "name": "number_guessing_game",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "lint": "bun lint --no-script --type-aware",
+    "lint:fix": "bun lint --no-script --fix",
+    "format": "bun fmt",
+    "format:check": "bun fmt --check",
+    "typecheck": "bun check"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  }
+}
